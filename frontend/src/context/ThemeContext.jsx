@@ -14,9 +14,10 @@ const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
     return settings?.appearance?.theme === "system"
       ? system
-      : settings?.appearance?.theme || system;
+      : settings?.appearance?.theme;
   });
 
+  // set theme into the settings context when it changes
   useEffect(() => {
     if (!settings?.appearance?.theme) return;
     if (settings.appearance.theme === "system") {
@@ -28,13 +29,14 @@ const ThemeProvider = ({ children }) => {
 
   // Update the theme in localStorage and apply the class to the document
   useEffect(() => {
-    document.documentElement.classList.toggle("dark", theme === "dark");
-
+    document.documentElement.classList.remove("light", "dark");
+    document.documentElement.classList.add(theme);
     localStorage.setItem("theme", theme);
   }, [theme]);
 
   // update the accent color in the document
   useEffect(() => {
+    localStorage.setItem("accentColor", settings?.appearance?.accentColor);
     const accentColor =
       settings?.appearance?.accentColor?.toLowerCase() || "green";
 

@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link href="/frontend/src/index.css" rel="stylesheet">
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("theme");
+        document.documentElement.classList.add(
+          savedTheme === "light" ? "light" : "dark",
+        );
+        document.documentElement.classList.toggle(
+          "sidebar-collapsed",
+          localStorage.getItem("sidebarCollapsed") === "true",
+        );
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CodeArena</title>
   </head>

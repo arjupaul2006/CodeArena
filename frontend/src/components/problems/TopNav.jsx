@@ -27,6 +27,17 @@ export default function TopNav() {
         </div>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-[#547060] dark:text-[#aabdaf]">
           <Link
+            to="/dashboard"
+            className={
+              location.pathname === "/dashboard"
+                ? "text-[#3f7d55] dark:text-[#86c79a] border-b-2 border-[#3f7d55] pb-5 pt-5 px-1 font-semibold"
+                : "hover:text-[#183226] dark:hover:text-[#edf4ef] transition-colors"
+            }
+          >
+            Dashboard
+          </Link>
+
+          <Link
             to="/problems"
             className={
               location.pathname === "/problems"
@@ -36,22 +47,20 @@ export default function TopNav() {
           >
             Problems
           </Link>
+
           <Link
             to="/contests"
-            className={
-              location.pathname === "/contests"
-                ? "text-[#3f7d55] dark:text-[#86c79a] border-b-2 border-[#3f7d55] pb-5 pt-5 px-1 font-semibold"
-                : "hover:text-[#183226] dark:hover:text-[#edf4ef] transition-colors"
-            }
+            className="hover:text-[#183226] dark:hover:text-[#edf4ef] transition-colors"
           >
             Contests
           </Link>
-          <a href="#" className="hover:text-[#183226] dark:hover:text-[#edf4ef] transition-colors">
-            Leaderboard
-          </a>
-          <a href="#" className="hover:text-[#183226] dark:hover:text-[#edf4ef] transition-colors">
-            Discuss
-          </a>
+
+          <Link
+            to="/submissions"
+            className="hover:text-[#183226] dark:hover:text-[#edf4ef] transition-colors"
+          >
+            Submissions
+          </Link>
         </nav>
       </div>
 

@@ -83,8 +83,8 @@ export default function Settings() {
     settings?.appearance || {
       theme: defaultPreferences.theme,
       accentColor: defaultPreferences.accentColor,
-      sidebarCollapsed: defaultPreferences.sidebarCollapsed,
       density: defaultPreferences.density,
+      sidebarCollapsed: defaultPreferences.sidebarCollapsed,
       animations: defaultPreferences.animations,
     },
   );
@@ -316,6 +316,24 @@ export default function Settings() {
               Manage your account, editor, appearance, and notifications in one
               place.
             </p>
+            <div
+              role="note"
+              className="mt-4 flex items-start gap-3 rounded-xl border-2 border-amber-400 bg-amber-50 px-4 py-3.5 text-amber-950 shadow-sm dark:border-amber-500 dark:bg-amber-950/40 dark:text-amber-100"
+            >
+              <Save className="mt-0.5 h-5 w-5 shrink-0 text-amber-700 dark:text-amber-300" />
+              <div>
+                <p className="text-sm font-extrabold uppercase tracking-wide">
+                  Reminder: save your changes
+                </p>
+                <p className="mt-1 text-sm">
+                  After updating your settings, click{" "}
+                  <span className="font-bold underline underline-offset-2">
+                    Save changes
+                  </span>{" "}
+                  to apply them.
+                </p>
+              </div>
+            </div>
           </div>
           <div className="grid gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
             <SettingsSidebar

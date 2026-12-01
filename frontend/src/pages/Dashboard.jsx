@@ -412,11 +412,11 @@ export default function DashboardOverview() {
 
         <main className="flex-1 p-4 lg:p-6 max-w-[1600px] w-full mx-auto space-y-6">
           {/* 1. Welcome Banner Hero */}
-          <div className="relative rounded-2xl bg-[#cfe8d3] border border-[#a6cbaa] dark:border-[#405747] p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 overflow-hidden shadow-xl shadow-[#9ab99f]/30">
+          <div className="relative rounded-2xl bg-[#cfe8d3] dark:bg-[#172019] border border-[#a6cbaa] dark:border-[#405747] p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 overflow-hidden shadow-xl shadow-[#9ab99f]/30">
             <div className="absolute -top-10 -right-10 w-48 h-48 bg-rose-500/10 rounded-full blur-3xl pointer-events-none"></div>
             <div>
               <h1 className="text-2xl lg:text-3xl font-extrabold text-[#183226] dark:text-[#edf4ef] tracking-tight">
-                Welcome back, Developer! ðŸ‘‹
+                Welcome back, Developer!
               </h1>
             </div>
             <button

@@ -37,7 +37,9 @@ export default function Sidebar() {
   return (
     <>
       {/* Desktop Sidebar */}
-      <aside className="fixed inset-y-0 left-0 z-50 hidden md:flex w-64 flex-col bg-[#d5e7d7] dark:bg-[#34483a] border-r border-[#b7d2bb] dark:border-[#405747] p-4 justify-between backdrop-blur-xl">
+      <aside
+        className="app-sidebar fixed inset-y-0 left-0 z-50 hidden w-64 flex-col justify-between border-r border-[#b7d2bb] bg-[#d5e7d7] p-4 backdrop-blur-xl dark:border-[#405747] dark:bg-[#34483a] md:flex"
+      >
         <div className="space-y-6">
           {/* Logo */}
           <div className="px-2 pt-1 flex items-center gap-2.5">
@@ -46,7 +48,10 @@ export default function Sidebar() {
             </div>
             <div>
               <span className="text-lg font-black tracking-tight text-[#183226] dark:text-[#edf4ef] flex items-center">
-                Code<span className="text-[#3f7d55] dark:text-[#86c79a]">Arena</span>
+                Code
+                <span className="text-[#3f7d55] dark:text-[#86c79a]">
+                  Arena
+                </span>
               </span>
               <span className="text-[10px] text-[#668170] dark:text-[#aabdaf] block font-mono">
                 v2.4.0 â€¢ Enterprise
@@ -86,13 +91,15 @@ export default function Sidebar() {
               to="/help"
               className="flex items-center gap-3 px-3 py-2 text-xs text-[#547060] dark:text-[#aabdaf] hover:text-[#183226] dark:hover:text-[#edf4ef] dark:text-[#edf4ef] rounded-lg transition-colors"
             >
-              <HelpCircle className="h-4 w-4 text-[#668170] dark:text-[#aabdaf]" /> Help & Docs
+              <HelpCircle className="h-4 w-4 text-[#668170] dark:text-[#aabdaf]" />{" "}
+              Help & Docs
             </Link>
             <button
               onClick={handleLogout}
               className="flex items-center gap-3 px-3 py-2 text-xs text-rose-700 hover:bg-rose-500/10 rounded-lg transition-colors dark:text-rose-300 dark:hover:text-rose-200"
             >
-              <LogOut className="h-4 w-4 text-rose-600 dark:text-rose-300" /> Logout
+              <LogOut className="h-4 w-4 text-rose-600 dark:text-rose-300" />{" "}
+              Logout
             </button>
           </div>
         </div>
@@ -108,7 +115,9 @@ export default function Sidebar() {
               key={idx}
               to={item.link}
               className={`flex flex-col items-center p-2 text-[10px] ${
-                isActive ? "text-[#3f7d55] dark:text-[#86c79a] font-bold" : "text-[#547060] dark:text-[#aabdaf]"
+                isActive
+                  ? "text-[#3f7d55] dark:text-[#86c79a] font-bold"
+                  : "text-[#547060] dark:text-[#aabdaf]"
               }`}
             >
               <Icon className="h-5 w-5 mb-0.5" />
